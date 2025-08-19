@@ -82,5 +82,4 @@ The program will generate:
 ---
 
 ## 👥 Authors
-- [Your Name]  
-- (Optional) Group partner  
+- [Vivek Shah](https://vivekshah.vercel.app/)
